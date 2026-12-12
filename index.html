@@ -1,0 +1,223 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NOVARYX | Build What's Next</title>
+  <meta name="description" content="NOVARYX — Technology, creativity and innovation.">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #080d19;
+      color: #ffffff;
+      line-height: 1.6;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 24px 8%;
+      border-bottom: 1px solid #202b40;
+    }
+
+    .logo {
+      font-size: 28px;
+      font-weight: bold;
+      letter-spacing: 3px;
+    }
+
+    .logo span {
+      color: #258bff;
+    }
+
+    nav a {
+      color: #c5cede;
+      text-decoration: none;
+      margin-left: 22px;
+      font-size: 14px;
+    }
+
+    .hero {
+      min-height: 75vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 80px 10%;
+    }
+
+    .tag {
+      color: #3998ff;
+      letter-spacing: 4px;
+      font-size: 13px;
+      margin-bottom: 20px;
+    }
+
+    h1 {
+      font-size: clamp(42px, 8vw, 76px);
+      line-height: 1.1;
+      max-width: 800px;
+    }
+
+    h1 span {
+      color: #3998ff;
+    }
+
+    .intro {
+      color: #aab6ca;
+      max-width: 540px;
+      margin: 25px 0;
+      font-size: 17px;
+    }
+
+    .button {
+      display: inline-block;
+      width: fit-content;
+      padding: 13px 28px;
+      background: #1677e8;
+      color: white;
+      text-decoration: none;
+      border-radius: 5px;
+      font-weight: bold;
+    }
+
+    section {
+      padding: 65px 10%;
+    }
+
+    .section-title {
+      font-size: 32px;
+      margin-bottom: 30px;
+    }
+
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 18px;
+    }
+
+    .service {
+      padding: 25px;
+      background: #101a2c;
+      border: 1px solid #24344d;
+      border-radius: 10px;
+    }
+
+    .service h3 {
+      color: #62aaff;
+      margin-bottom: 12px;
+    }
+
+    .service p {
+      color: #aab6ca;
+      font-size: 14px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px;
+      border-top: 1px solid #202b40;
+      color: #8996aa;
+      font-size: 13px;
+    }
+
+    @media (max-width: 600px) {
+      header {
+        padding: 18px 5%;
+      }
+
+      nav a {
+        margin-left: 10px;
+        font-size: 12px;
+      }
+
+      .hero {
+        padding: 65px 7%;
+      }
+
+      section {
+        padding: 50px 7%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="logo">NA<span>X</span></div>
+
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#services">Services</a>
+      <a href="#about">About</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="hero" id="home">
+      <p class="tag">WELCOME TO NOVARYX</p>
+
+      <h1>
+        BUILD <span>WHAT'S NEXT.</span>
+      </h1>
+
+      <p class="intro">
+        Technology, creativity and innovation.
+        We believe in building digital experiences
+        that move ideas into the future.
+      </p>
+
+      <a href="#services" class="button">Explore Our Services</a>
+    </div>
+
+    <section id="services">
+      <h2 class="section-title">Our Services</h2>
+
+      <div class="services">
+        <div class="service">
+          <h3>Software Development</h3>
+          <p>Building digital solutions and software experiences.</p>
+        </div>
+
+        <div class="service">
+          <h3>Artificial Intelligence</h3>
+          <p>Exploring intelligent technologies and AI solutions.</p>
+        </div>
+
+        <div class="service">
+          <h3>Digital Design</h3>
+          <p>Creating modern and meaningful digital designs.</p>
+        </div>
+
+        <div class="service">
+          <h3>Digital Marketing</h3>
+          <p>Helping ideas connect with the digital world.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <h2 class="section-title">About NOVARYX</h2>
+      <p class="intro">
+        NOVARYX is a digital brand built around
+        technology, creativity and innovation.
+        Our journey starts here.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    NOVARYX © 2026 — BUILD WHAT'S NEXT.
+  </footer>
+
+</body>
+</html>
