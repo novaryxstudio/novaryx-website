@@ -63,8 +63,7 @@
       letter-spacing: 3px;
     }
 
-    .logo span { color: var(--blue); }
-
+    
     .nav-links {
       display: flex;
       gap: 28px;
@@ -225,7 +224,7 @@
   <header>
     <div class="container">
       <nav>
-        <a class="logo" href="#home">NA<span>X</span></a>
+        <a class="logo" href="#home">NAX</a>
 
         <div class="nav-links">
           <a href="#home">Home</a>
